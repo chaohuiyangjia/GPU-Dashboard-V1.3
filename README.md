@@ -258,12 +258,12 @@ py -3.13 -m pip install nuitka zstandard ordered-set
 
 - 面向 **Windows + NVIDIA 显卡 + llama.cpp** 场景；`SERVERS` 里的端口/模型是作者机器的示例配置，请按自己的环境修改。
 - 面板只在本地回环地址监听（`127.0.0.1`），不对外暴露服务。
-- README 与项目文档部分内容由 AI 辅助生成，关键结论均经本机实测验证。
+- 所有文档中的数字与结论均来自本机实测，可对照 `data/` 账本复核。
 
 ## 📄 许可证
 
 [MIT](LICENSE) © 2026 chaohuiyangjia
 
 <div align="center">
-  <sub>Built with ☕ + CUDA + 较真精神</sub>
+  <sub>CUDA · llama.cpp · 本地优先</sub>
 </div>
