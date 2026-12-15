@@ -446,18 +446,3 @@ python -m nuitka --onefile --windows-console-mode=force --assume-yes-for-downloa
 
 V1.3 是独立目录，原 V1.2 一个字都没改。要继续用旧版就打开 `GPU显卡仪表盘V1.2/`（8090），
 两版互不共享数据文件；V1.3 关掉窗口即退出。
-
----
-
-内容由AI生成
-
----
-AIGC:
-  Label: "1"
-  ContentProducer: 001191340100MA8QP9WJ5400000
-  ProduceID: 47a1ec2e-3879-4e27-bec2-cd1bab2474d2:91a1bb4d-8b41-48ce-b8e9-26c0d9cbe52e
-  ReservedCode1: ""
-  ContentPropagator: 001191340100MA8QP9WJ5400000
-  PropagateID: 47a1ec2e-3879-4e27-bec2-cd1bab2474d2:91a1bb4d-8b41-48ce-b8e9-26c0d9cbe52e
-  ReservedCode2: ""
----
