@@ -9,6 +9,9 @@ venv/
 *.spec
 build/
 
+# WorkBuddy 内部数据（不进公开仓库）
+.workbuddy/
+
 # 编辑器 / 系统
 .vscode/
 .idea/
