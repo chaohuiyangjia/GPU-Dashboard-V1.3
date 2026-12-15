@@ -1,0 +1,19 @@
+# 二进制文件：禁止 git 做任何换行符转换
+*.exe binary
+*.png binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.svg binary
+
+# bat/ps1 是 Windows 脚本，必须保留 CRLF，禁止自动转 LF
+*.bat -text
+*.cmd -text
+*.ps1 -text
+
+# 文本源码统一 LF
+*.py text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.js text eol=lf
