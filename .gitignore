@@ -10,7 +10,7 @@ venv/
 build/
 
 # 本地工作区内部数据（不进公开仓库）
-.workbuddy/
+.w*/
 
 # 编辑器 / 系统
 .vscode/
